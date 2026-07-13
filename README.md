@@ -1,5 +1,5 @@
 # 👨‍💻 Faishal Ananda Rachman
-### 🚀 Computer Engineering Technology Student | IoT & Software Developer
+### Computer Engineering Technology Student | IoT & Software Developer
 
 <div align="left">
   <a href="https://linkedin.com/in/faishalananda"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -37,7 +37,8 @@ Welcome to my GitHub! I am a passionate developer from Indonesia 🇮🇩, curre
 </div>
 <br>
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=geprekyumeko&theme=onedark&hide_border=true" width="60%" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=geprekyumeko&theme=onedark&hide_border=true" width="48%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=geprekyumeko&theme=onedark&hide_border=true&custom_title=My%20Programming%20Languages" width="48%" alt="Top Languages" />
 </div>
 
 ---
