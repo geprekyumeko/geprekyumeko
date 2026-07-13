@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👨‍💻 Faishal Ananda Rachman
+### 🚀 Computer Engineering Technology Student | IoT & Software Developer
 
-<!--
-**geprekyumeko/geprekyumeko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="left">
+  <a href="https://linkedin.com/in/faishalananda"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:faishalanandarachman@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=geprekyumeko&label=Profile%20Views&color=blue&style=flat-square" alt="Profile views" />
+</div>
+<br>
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I am a passionate developer from Indonesia 🇮🇩, currently studying at Politeknik Negeri Semarang. My work focuses on bridging the gap between hardware and software—building everything from responsive mobile applications to automated Internet of Things (IoT) systems and robust network infrastructures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+**Software & Mobile Development**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=flutter,laravel,php,html,css" />
+</a>
+
+**Infrastructure, IoT & Database**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,arduino,mysql,firebase" />
+</a>
+
+**Languages & Interactive Tech**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,c,cs,unity" />
+</a>
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=geprekyumeko&theme=onedark&hide_border=true&bg_color=1e1e1e" width="100%" alt="GitHub Activity Graph" />
+</div>
+<br>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=geprekyumeko&theme=onedark&hide_border=true" width="60%" alt="GitHub Streak" />
+</div>
+
+---
+<p align="center"><i>"Building digital solutions, one commit at a time."</i></p>
